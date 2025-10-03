@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "tracecarbon",
+    "slug": "snack-92d3d2cd-908b-4981-be48-53d10278d737",
+    "version": "1.0.0",
+    "owner": "akihsr",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3c73510c-a24b-49b3-bdfc-bfc427fd3fe0"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/3c73510c-a24b-49b3-bdfc-bfc427fd3fe0"
+    }
+  }
+}
